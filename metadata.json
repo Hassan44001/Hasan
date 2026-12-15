@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Snake",
+  "description": "Precision arcade Snake game with smooth movement, live food tracking, combo scoring, and customizable arena rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
